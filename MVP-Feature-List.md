@@ -15,9 +15,17 @@ Lists display user generated tasks that were created on that tab
 * * create lists/tasks
 * * edit lists/tasks
 * * delete lists/tasks
+* Logged in users can mark tasks as completed
+* * The task will be removed from the incomplete tab to the complete tab
 
 ## 4. Task Details
-* 
+* Upon clicking the task, logged in users can see that specific task's...
+* * the details pop in through an animation
+* * task name
+* * due date
+* * list assignment
+* * close button, but the user can also click outside the box
+* * description
 
 ## 5. List Summary
 * Logged in users can see total number of tasks...
@@ -26,6 +34,8 @@ Lists display user generated tasks that were created on that tab
 * * completed
 
 ## 6. Search
+* Logged in users can filter tasks based on keywords of the task title upon pressing a button
+* A search summary will populate for the search result
 
 ## 7. Production README
 * Brief explanation of what the app is and does.
@@ -38,3 +48,7 @@ Lists display user generated tasks that were created on that tab
 * Code snippets to highlight the best code
 
 ## 8. Bonus Features
+* Bonus: Autocomplete SmartAdd of task properties
+* Bonus: Subtasks
+* Bonus: Social/Competitive task completion
+* Bonus: Motivation
