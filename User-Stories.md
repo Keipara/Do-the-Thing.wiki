@@ -46,8 +46,15 @@
 
 ## Tasks
 ### Create tasks
+* As a logged in user, I want to be able to create new tasks through a form field in the `Incomplete` tab.
+    * I should be able to select a list, a due date, and a priority for the task
+    * Upon successful addition, the task should appear in the `All task` view and in the assigned list view.
 
 ### View tasks
+* As a logged in user, I can view all the incomplete and complete tasks.
+  * When I click on a category in the `Inbox` or `Lists` , I can view the tasks assigned to that category.
+  * I can view the new and ongoing tasks in the `Incomplete` tab.
+  * I can view the finished tasks in the `Completed` tab.
 
 ### Update tasks
 
@@ -56,9 +63,16 @@
 ### Task details
 
 ### Inbox/Overview
+* As a logged in user, I want to see a list of all my tasks.
+  * so that I can edit or delete or mark them as complete.
+* As a logged in user, I want to see a list of all the tasks that are due today, tomorrow, and this week.
 
 ### Lists
 
 ### List summary
 
 ### Search
+* As a logged in user, I want to be able to search for tasks using keywords typed into a search bar in the navigation at the top of the hub.
+  * When I enter the search term in the search bar and press enter (or) click the search button:
+    * The task(s) containing the keywords is displayed in the central tasks pane.
+    * When no tasks match the search term, a message 'Sorry! No results found.' is displayed in the central tasks pane.
