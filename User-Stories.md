@@ -55,7 +55,7 @@
   * When I click on a category in the `Inbox` or `Lists` , I can view the tasks assigned to that category.
     * I can view the new and ongoing tasks in the `Incomplete` tab.
     * I can view the finished tasks in the `Completed` tab.
-    * I can change the priority of the tasks.
+    * I can change the _priority_ of the tasks.
 
 ### Task details
 * As a logged in user, I would like to see a detailed view of the tasks.
