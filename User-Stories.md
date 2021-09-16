@@ -68,8 +68,13 @@
 * As a logged in user, I want to see a list of all the tasks that are due today, tomorrow, and this week.
 
 ### Lists
+* As a logged in user, I want to group my tasks into different custom lists (categories).
+  * I can add a list, rename a list, and delete a list.
+  * When I delete a list, the incomplete and completed tasks in the list are moved to the trash.
 
 ### List summary
+* As a logged in user, I want to see a summary of the tasks in my lists.
+  * When I click on a list, the summary shows the total number of tasks in that list and the number of completed tasks
 
 ### Search
 * As a logged in user, I want to be able to search for tasks using keywords typed into a search bar in the navigation at the top of the hub.
