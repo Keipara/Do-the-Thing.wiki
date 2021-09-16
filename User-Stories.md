@@ -59,6 +59,11 @@
 ### Update tasks
 
 ### Delete tasks
+* As a logged in user, I want to delete the tasks that are no longer relevant.
+  * When I click on the `delete icon` located at the right end of the task name:
+    * The task is removed from the central task pane and moved to the trash (or)
+    *  A modal/pop-up window asks confirmation for permanent deletion of the task.
+       * So that I don't accidentally delete the task.
 
 ### Task details
 
@@ -70,11 +75,17 @@
 ### Lists
 * As a logged in user, I want to group my tasks into different custom lists (categories).
   * I can add a list, rename a list, and delete a list.
-  * When I delete a list, the incomplete and completed tasks in the list are moved to the trash.
+   * When I delete a list:
+     * The incomplete and completed tasks in the list are moved to the trash (or) 
+     * A modal/pop-up window shows the number of tasks in the list and asks confirmation for permanent deletion of the tasks.
+       * So that I can verify the tasks and don't accidentally delete them.
 
 ### List summary
 * As a logged in user, I want to see a summary of the tasks in my lists.
-  * When I click on a list, the summary shows the total number of tasks in that list and the number of completed tasks
+  * When I click on a list, the summary shows the total number of tasks, number of completed tasks, and the time estimate
+    * So that I'm cognizant of the tasks status in each list
+  * When I add, remove, or edit a task:
+    * The list summary updates to reflect the changes.
 
 ### Search
 * As a logged in user, I want to be able to search for tasks using keywords typed into a search bar in the navigation at the top of the hub.
