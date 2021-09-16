@@ -89,7 +89,7 @@
 ### Inbox/Overview
 * As a logged in user, I want to see a list of all my tasks.
   * So that I can edit or delete or mark them as complete.
-* As a logged in user, I want to see a list of all the tasks that are due today, tomorrow, and this week.
+* As a logged in user, I want to see a list of all the tasks that are due today, tomorrow, and the current week.
 
 ### Lists
 * As a logged in user, I want to group my tasks into different custom lists (categories).
