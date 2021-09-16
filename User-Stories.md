@@ -58,6 +58,9 @@
   * I can change the priority of the tasks.
 
 ### Task details
+* As a logged in user, I would like to see a detailed view of the tasks.
+  * When I click on a task , a window displaying the task details appears on the right.
+    * I can view or edit the task name, due date, list, time estimate, and task description.
 
 ### Update tasks
 * As a logged in user, I would like to update the details of the tasks.
