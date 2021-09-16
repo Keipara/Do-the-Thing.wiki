@@ -1,4 +1,3 @@
-# User Stories
 ## Users
 ### Home page
 * As a user visiting the website for the first time, I want to clearly understand the services the website provides.
