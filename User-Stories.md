@@ -1,3 +1,4 @@
+# User Stories
 ## Users
 ### Home page
 * As a user visiting the website for the first time, I want to clearly understand the services the website provides.
@@ -53,9 +54,9 @@
 ### View tasks
 * As a logged in user, I can view all the incomplete and complete tasks.
   * When I click on a category in the `Inbox` or `Lists` , I can view the tasks assigned to that category.
-  * I can view the new and ongoing tasks in the `Incomplete` tab.
-  * I can view the finished tasks in the `Completed` tab.
-  * I can change the priority of the tasks.
+    * I can view the new and ongoing tasks in the `Incomplete` tab.
+    * I can view the finished tasks in the `Completed` tab.
+    * I can change the priority of the tasks.
 
 ### Task details
 * As a logged in user, I would like to see a detailed view of the tasks.
@@ -72,12 +73,12 @@
 
 ### Task status
 * As a logged in user, I want to be able to mark a task as complete and revert the status to incomplete if desired.
- * When I click on a task in the default `Incomplete` tab:
-   * I can access the button with a tick mark at the top to move the task from the `Incomplete` tab to the `Completed` tab.
+  * When I click on a task in the default `Incomplete` tab:
+    * I can access the button with a tick mark at the top to move the task from the `Incomplete` tab to the `Completed` tab.
     * So that my default view always lists the tasks that are yet to be done.
- * When I click on a task in the `Completed` tab:
-   * I can access the button with a undo sign at the top to move the task from the `Completed` tab to the `Incomplete` tab.
-    * So that I can continue working on the task.
+  * When I click on a task in the `Completed` tab:
+    * I can access the button with a undo sign at the top to move the task from the `Completed` tab to the `Incomplete` tab.
+      * So that I can continue working on the task.
 
 ### Delete tasks
 * As a logged in user, I want to delete the tasks that are no longer relevant.
@@ -88,7 +89,7 @@
 
 ### Inbox/Overview
 * As a logged in user, I want to see a list of all my tasks.
-  * so that I can edit or delete or mark them as complete.
+  * So that I can edit or delete or mark them as complete.
 * As a logged in user, I want to see a list of all the tasks that are due today, tomorrow, and this week.
 
 ### Lists
