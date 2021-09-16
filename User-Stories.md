@@ -56,7 +56,15 @@
   * I can view the new and ongoing tasks in the `Incomplete` tab.
   * I can view the finished tasks in the `Completed` tab.
 
+### Task details
+
 ### Update tasks
+* As a logged in user, I would like to update the details of the tasks.
+  * When I click on a task , a window displaying the task details appears on the right.
+    * I can edit the task name, due date, list, and time estimate.
+    * I can add additional details for the task in a description box.
+    * I can click on `Save` button to save the changes or the `Cancel` button to discard the changes (or)
+    * I can click outside the respective fields to automatically save the changes.
 
 ### Delete tasks
 * As a logged in user, I want to delete the tasks that are no longer relevant.
@@ -64,8 +72,6 @@
     * The task is removed from the central task pane and moved to the trash (or)
     *  A modal/pop-up window asks confirmation for permanent deletion of the task.
        * So that I don't accidentally delete the task.
-
-### Task details
 
 ### Inbox/Overview
 * As a logged in user, I want to see a list of all my tasks.
@@ -82,8 +88,8 @@
 
 ### List summary
 * As a logged in user, I want to see a summary of the tasks in my lists.
-  * When I click on a list, the summary shows the total number of tasks, number of completed tasks, and the time estimate
-    * So that I'm cognizant of the tasks status in each list
+  * When I click on a list, the summary shows the total number of tasks, number of completed tasks, and the total time estimate
+    * So that I'm cognizant of the tasks status and time requirement in each list
   * When I add, remove, or edit a task:
     * The list summary updates to reflect the changes.
 
