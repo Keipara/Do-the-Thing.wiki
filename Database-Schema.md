@@ -24,8 +24,8 @@
 |-------------|-----------|-----------------------|
 | id          | int       | not null, primary key |
 | name        | varchar   | not null              |
-| due         | date      | not null              |
+| due         | date      |                       |
 | complete    | boolean   | not null              |
 | listId      | int       | not null, foreign key |
-| description | text      | not null              |
+| description | text      |                       |
 * `listId` references `lists` table
