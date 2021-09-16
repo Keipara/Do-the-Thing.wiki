@@ -55,6 +55,7 @@
   * When I click on a category in the `Inbox` or `Lists` , I can view the tasks assigned to that category.
   * I can view the new and ongoing tasks in the `Incomplete` tab.
   * I can view the finished tasks in the `Completed` tab.
+  * I can change the priority of the tasks.
 
 ### Task details
 
@@ -65,6 +66,15 @@
     * I can add additional details for the task in a description box.
     * I can click on `Save` button to save the changes or the `Cancel` button to discard the changes (or)
     * I can click outside the respective fields to automatically save the changes.
+
+### Task status
+* As a logged in user, I want to be able to mark a task as complete and revert the status to incomplete if desired.
+ * When I click on a task in the default `Incomplete` tab:
+   * I can access the button with a tick mark at the top to move the task from the `Incomplete` tab to the `Completed` tab.
+    * So that my default view always lists the tasks that are yet to be done.
+ * When I click on a task in the `Completed` tab:
+   * I can access the button with a undo sign at the top to move the task from the `Completed` tab to the `Incomplete` tab.
+    * So that I can continue working on the task.
 
 ### Delete tasks
 * As a logged in user, I want to delete the tasks that are no longer relevant.
