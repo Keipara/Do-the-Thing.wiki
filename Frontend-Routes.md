@@ -32,7 +32,6 @@ This route leads to both predefined and custom lists
 * `POST /lists`
 * `POST /lists/:listId/tasks`
 * `DELETE /lists/:listId`
-* `PATCH /tasks/:taskId`
 
 
 
