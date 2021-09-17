@@ -33,7 +33,6 @@ This route leads to both predefined and custom lists
 * `POST /lists/:listId/tasks`
 * `DELETE /lists/:listId`
 * `PATCH /tasks/:taskId`
-  *This moves any task to any list, including trash 
 
 
 
@@ -50,4 +49,3 @@ This is the page where the task details are presented.
 ### Custom lists' tasks page(s)
 * `GET /tasks/:taskId`
 * `PATCH /tasks/:taskId` 
-  *This can move any task to any list, excluding trash, in addition to other details about the task
