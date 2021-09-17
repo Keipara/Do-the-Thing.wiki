@@ -37,7 +37,9 @@ This route leads to both predefined and custom lists
 
 ## `/:trashListId`
 This is the page where all deleted tasks are compiled.
+
 //This is a list route- the routes for the trashId will be different from the others.
+
 //Trash is going to be a predefined list
 ### Trashed tasks page
 * `GET /trash`
