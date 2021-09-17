@@ -22,27 +22,32 @@ This page displays a signup form.
 * `POST /signup`
 
 
-## `/app/lists/:listId`
+
+## `/lists`
 This route leads to both predefined and custom lists
 ### Specific lists pages
-* `GET /app/lists/:listId` *Renders tasks as well
-* `POST /app/lists/:listId`
-* `POST /app/lists/:listId/:taskId`
-* `DELETE /app/lists/:listId`
-* `DELETE /app/lists/:listId/:taskId`
+* `GET /lists/:listId` *Renders tasks as well
+* `POST /lists`
+* `POST /lists/:listId/tasks`
+* `DELETE /lists/:listId`
+* `PATCH /tasks/:taskId
+  *This moves any task to any list, including trash 
 
 
 
-## `/app/trash`
+## `/:trashListId`
 This is the page where all deleted tasks are compiled.
+//This is a list route- the routes for the trashId will be different from the others.
+//Trash is going to be a predefined list
 ### Trashed tasks page
-* `GET /app/trash`
-* `DELETE /app/trash/:taskId`
+* `GET /trash`
+* `DELETE /:trashListId/:taskId`
 
 
 
-## `/app/tasks`
+## `/tasks`
 This is the page where the task details are presented.
 ### Custom lists' tasks page(s)
-* `GET /app/tasks/:taskId`
-* `PATCH /app/tasks/:taskId`
+* `GET /tasks/:taskId`
+* `PATCH /tasks/:taskId` 
+  *This can move any task to any list, excluding trash, in addition to other details about the task
