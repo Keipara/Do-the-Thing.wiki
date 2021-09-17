@@ -7,19 +7,21 @@ This is the home page for logged out users. This displays infographic and releva
 
 
 
-## `/login/`
+## `/login`
 This page displays a log in form
 ### Login page
 * `GET /login`
 * `POST /login`
+* `POST /demo`
 
 
 
-## `/signup/`
+## `/signup`
 This page displays a signup form.
 ### Signup page
 * `GET /signup`
 * `POST /signup`
+* `POST /demo`
 
 
 
@@ -30,20 +32,16 @@ This route leads to both predefined and custom lists
 * `POST /lists`
 * `POST /lists/:listId/tasks`
 * `DELETE /lists/:listId`
-* `PATCH /tasks/:taskId
+* `PATCH /tasks/:taskId`
   *This moves any task to any list, including trash 
 
 
 
 ## `/:trashListId`
 This is the page where all deleted tasks are compiled.
-
-//This is a list route- the routes for the trashId will be different from the others.
-
-//Trash is going to be a predefined list
 ### Trashed tasks page
 * `GET /trash`
-* `DELETE /:trashListId/:taskId`
+* `DELETE /tasks/:taskId`
 
 
 
