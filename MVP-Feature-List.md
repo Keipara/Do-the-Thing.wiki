@@ -25,8 +25,8 @@ Lists display user generated tasks that were created on that tab
   * task name
   * due date
   * list assignment
-  * checkbox to move to completion
-  * description
+  * checkbox to move task to completion
+  * task description
   * save button and close button
  
 
