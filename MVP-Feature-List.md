@@ -1,5 +1,5 @@
 # MVP List
-Do The Thing, a Remember the Milk clone, is a website for users to log and keep track of assignments.
+Do The Thing, a Remember the Milk clone, is a website for students to log and keep track of assignments, assessments, and more.
 
 ## 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
