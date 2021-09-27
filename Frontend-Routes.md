@@ -12,7 +12,7 @@ This page displays a log in form
 ### Login page
 * `GET /login`
 * `POST /login`
-* `POST /demo`
+* `GET /demo`
 
 
 
@@ -25,26 +25,25 @@ This page displays a signup form.
 
 
 
-## `/lists`
+## `/tasks/lists`
 This route leads to both predefined and custom lists
 ### Specific lists pages
-* `GET /lists/:listId` *Renders tasks as well
-* `POST /lists`
+* `GET /tasks/:listId` *Renders tasks as well
+* `GET /tasks/list-list` *Renders lists of particular user
+* `POST /tasks/add-list` 
+* `POST /tasks/add-tasks` 
 * `POST /lists/:listId/tasks`
-* `DELETE /lists/:listId`
-
-
-
-## `/:trashListId`
-This is the page where all deleted tasks are compiled.
-### Trashed tasks page
-* `GET /trash`
-* `DELETE /tasks/:taskId`
+* `DELETE /tasks/lists/delete/:listId`
 
 
 
 ## `/tasks`
 This is the page where the task details are presented.
 ### Custom lists' tasks page(s)
-* `GET /tasks/:taskId`
+* `GET /:taskId`
+* `GET /tasks/search/:searchTerm` 
+* `GET /tasks/:taskId/edit` 
+* `POST /tasks/:taskId/edit` 
+* `POST /tasks/:taskId`
 * `PATCH /tasks/:taskId` 
+* `POST /tasks/delete/:taskId` 
