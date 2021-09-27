@@ -40,10 +40,8 @@ This route leads to both predefined and custom lists
 ## `/tasks`
 This is the page where the task details are presented.
 ### Custom lists' tasks page(s)
-* `GET /:taskId`
-* `GET /tasks/search/:searchTerm` 
+* `GET /tasks/:taskId`
 * `GET /tasks/:taskId/edit` 
 * `POST /tasks/:taskId/edit` 
 * `POST /tasks/:taskId`
-* `PATCH /tasks/:taskId` 
 * `POST /tasks/delete/:taskId` 
