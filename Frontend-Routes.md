@@ -29,19 +29,11 @@ This page displays a signup form.
 This route leads to both predefined and custom lists
 ### Specific lists pages
 * `GET /tasks/:listId` *Renders tasks as well
-* `GET /tasks/list-list` *Renders lists of particular user
-* `POST /tasks/add-list` 
-* `POST /tasks/add-tasks` 
-* `POST /lists/:listId/tasks`
-* `DELETE /tasks/lists/delete/:listId`
-
+* `POST /tasks/lists/:listId/`
 
 
 ## `/tasks`
 This is the page where the task details are presented.
 ### Custom lists' tasks page(s)
 * `GET /tasks/:taskId`
-* `GET /tasks/:taskId/edit` 
-* `POST /tasks/:taskId/edit` 
-* `POST /tasks/:taskId`
-* `POST /tasks/delete/:taskId` 
+* `GET /tasks/:taskId/edit`
