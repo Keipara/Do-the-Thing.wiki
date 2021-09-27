@@ -1,5 +1,5 @@
 # Database Schema
-## `users`
+## `Users`
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | int       | not null, primary key |
@@ -10,16 +10,16 @@
 | hashedPassword | varchar   | not null              |
 
 
-## `lists`
+## `Lists`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | int       | not null, primary key |
 | name        | varchar   | not null              |
 | userId      | int       | not null, foreign key |
-* `userId` references `users` table
+* `userId` references `Users` table
 
 
-## `tasks`
+## `Tasks`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | int       | not null, primary key |
@@ -28,4 +28,4 @@
 | complete    | boolean   | not null              |
 | listId      | int       | not null, foreign key |
 | description | text      |                       |
-* `listId` references `lists` table
+* `listId` references `Lists` table
