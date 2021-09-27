@@ -1,7 +1,7 @@
 # User-facing routes
 
 ## `/`
-This is the home page for logged out users. This displays infographic and relevant links highlighting the features of the website. This log-in and signup buttons will be readily available.
+This is the home page for logged out users. This displays site details and relevant links highlighting the features of the website. This log-in and signup buttons will be readily available.
 ### Home page
 * `GET /`
 
