@@ -27,5 +27,5 @@
 | due         | date      |                       |
 | complete    | boolean   | not null              |
 | listId      | int       | not null, foreign key |
-| description | text      |                       |
+| description | varchar   |                       |
 * `listId` references `Lists` table
