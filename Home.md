@@ -1,4 +1,4 @@
-# Welcome to the FullstaAck-Pack wiki!
+# Welcome to Do The Thing wiki!
 ### A task tracker to keep track of all the things you need to do! Do The Thing, a Remember the Milk clone, is a website for students to log and keep track of assignments, assessments, and more.
 
 ## [API Documentation](https://github.com/Keipara/Do-the-Thing/wiki/API-Documentation)
