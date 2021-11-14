@@ -4,6 +4,7 @@ This web app uses the following API routes to dynamically update the page to cre
 ## User
   * `POST /api/auth/login` - login
   * `POST /api/auth/logout` - logout
+  * `POST /api/auth/signup` - signup
  
 ## Songs
   * `GET /api/songs/:id` - shows relevant data for album/review/playlist/artist page and music player
